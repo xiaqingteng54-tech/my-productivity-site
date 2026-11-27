@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>07_Kimi_Red_Team_Review</title><meta charset="utf-8"/><link rel="preload" href="../../../index-bb6c1746.css" as="style"/><link rel="preload" href="../../../prescript-2bfc6315.js" as="script"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Quartz 5"/><meta property="og:title" content="07_Kimi_Red_Team_Review"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="07_Kimi_Red_Team_Review"/><meta name="twitter:description" content="07_Kimi_Red_Team_Review.md A."/><meta property="og:description" content="07_Kimi_Red_Team_Review.md A."/><meta property="og:image:alt" content="07_Kimi_Red_Team_Review.md A."/><meta property="og:image" content="https://xiaqingteng54-tech.github.io/my-productivity-site/static/og-image.png"/><meta property="og:image:url" content="https://xiaqingteng54-tech.github.io/my-productivity-site/static/og-image.png"/><meta name="twitter:image" content="https://xiaqingteng54-tech.github.io/my-productivity-site/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="xiaqingteng54-tech.github.io/my-productivity-site"/><meta property="og:url" content="https://xiaqingteng54-tech.github.io/my-productivity-site/1-projects/nikita项目审核/逃税case/07_kimi_red_team_review"/><meta property="twitter:url" content="https://xiaqingteng54-tech.github.io/my-productivity-site/1-projects/nikita项目审核/逃税case/07_kimi_red_team_review"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="07_Kimi_Red_Team_Review.md A."/><meta name="generator" content="Quartz"/><link href="../../../index-bb6c1746.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-735924e0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-589c1cea.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-bbc3f7c0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-2911f5d1.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-e427079e.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-53b25b2b.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-c93c6a44.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-8a06014f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-77d6a441.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-6ee21cee.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-1ea6ad18.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-34bdfded.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-788c9ca3.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-642859cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-4abc06bd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-274a3dfe.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-94cb6c84.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-58d5ff56.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../component-7262b5a7.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../static/resource-style-a5c806d2.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../static/resource-style-6bd36952.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../static/resource-style-9857b007.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../../../static/resource-style-d3a1a224.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../../prescript-2bfc6315.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../../../static/contentIndex.json").then(data => data.json())</script><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted%20Grotesk%3Awght%40400%3B700&amp;family=Source%20Sans%20Pro%3Aital%2Cwght%400%2C400%3B0%2C600%3B1%2C400%3B1%2C600&amp;family=IBM%20Plex%20Mono%3Awght%40400%3B600&amp;display=swap"/></head><body data-slug="1-projects/nikita项目审核/逃税case/07_kimi_red_team_review" data-basepath="/my-productivity-site"><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../../..">Quartz 5</a></h2><div class="mobile-only"><div class="spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button" aria-label="Search" aria-expanded="false"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something..." placeholder="Search for something..."/><div class="search-layout" data-preview="true" data-field-priority="[&quot;title&quot;,&quot;content&quot;,&quot;tags&quot;]"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="Dark mode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="Reader mode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a2, b2) => {\n    if (!a2.isFolder &amp;&amp; !b2.isFolder || a2.isFolder &amp;&amp; b2.isFolder) {\n      return (a2.displayName || \&quot;\&quot;).localeCompare(b2.displayName || \&quot;\&quot;, void 0, {\n        numeric: true,\n        sensitivity: \&quot;base\&quot;\n      });\n    }\n    if (!a2.isFolder &amp;&amp; b2.isFolder) {\n      return 1;\n    }\n    return -1;\n  }&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;(node) => {\n    return node;\n  }&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-7" aria-label="Explorer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-7" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../1-projects/">1-Projects</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../1-projects/nikita项目审核/">Nikita项目审核</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../1-projects/nikita项目审核/逃税case/">逃税case</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>07_Kimi_Red_Team_Review</a></div></nav><h1 class="article-title">07_Kimi_Red_Team_Review</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-20T11:42:16.177Z">Nov 20, 2026</time><span>24 min read</span></p></div></div><article class="popover-hint"><div class="markdown-preview-view markdown-rendered"><h1 id="07_kimi_red_team_reviewmd">07_Kimi_Red_Team_Review.md<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#07_kimi_red_team_reviewmd" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h1 id="a-审查基本信息">A. 审查基本信息<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#a-审查基本信息" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>项目名称</td><td>Tax Evasion 精准命中 Sample 评估（电商商户名单命中风险处置初稿）</td></tr><tr><td>初稿版本</td><td>Tax Evasion精准命中Sample评估.docx（用户上传）</td></tr><tr><td>审查日期</td><td>2026-11-20</td></tr><tr><td>审查轮次</td><td>第一轮（独立审查，未接收其他 Agent 意见）</td></tr><tr><td>审查范围</td><td>初稿全部内容：法律定性部分（FATF / 2024《反洗钱法》/《刑法》第191条）+ 9个命中样本案例的评估与处置建议</td></tr><tr><td>审查方法</td><td>反设结论法、最不利监管视角、法律解释极限测试、遗漏测试</td></tr></tbody></table></div>
+<p><strong>独立性声明</strong>：本审查仅基于初稿文本及公开法律资料独立作出，未将任何其他 Agent 意见作为论证基础。所有引用的法律依据均经独立核验。</p>
+<hr/>
+<h1 id="b-红队总体结论">B. 红队总体结论<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#b-红队总体结论" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="最可能存在的三个重大问题">最可能存在的三个重大问题<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#最可能存在的三个重大问题" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>
+<p><strong>「初判与电商洗钱关联低」缺乏法律依据，且与现行司法解释文义相悖。</strong> 该结论贯穿多个案例，是初稿的核心运营判断，但初稿未提供任何方法论支撑。恰恰相反：《刑法》第312条（掩饰、隐瞒犯罪所得、犯罪所得收益罪）适用于一切犯罪所得，两高《关于办理掩饰、隐瞒犯罪所得、犯罪所得收益刑事案件适用法律若干问题的解释》（法释〔2025〕13号，2025-08-26施行）第1条明确”其他方法”包括<strong>提供资金账户、转账或者其他支付结算</strong>——电商平台的结算通道正是该条文文义覆盖的处置手段。命中主体均有伪造发票（Forgery）、欺诈前科，具备制造虚假交易流水与单证的能力。FATF 将税务犯罪列为洗钱指定上游犯罪类别，本身即反映国际社会对其洗钱关联性的评估。<strong>该结论应推翻。</strong></p>
+</li>
+<li>
+<p><strong>法律定性部分遗漏两项已生效的关键司法解释及一次刑法修正。</strong> 初稿定稿于 2026 年，但只字未提：① 两高《关于办理洗钱刑事案件适用法律若干问题的解释》（法释〔2024〕10号，2024-08-20施行），其中第1-2条明确自洗钱/他洗钱认定标准；② 上述法释〔2025〕13号；③ 《刑法修正案（十一）》（2021-03-01施行）将自洗钱入刑、删除”明知&quot;&quot;协助”要件。遗漏导致”税务犯罪所得不受洗钱刑事规制”的错误印象无法被纠正。</p>
+</li>
+<li>
+<p><strong>完全缺失平台自身义务主体分析。</strong> 初稿只从”商户是否在洗钱”的视角分析，未回答”平台（或其结算通道主体）对谁负什么法定义务”。若商户销售结算由平台关联支付机构/银行提供，则该主体作为《反洗钱法》（2024修订，2025-01-01施行）下的义务机构，对”其他犯罪所得”（明确包括税务犯罪所得）负有客户尽调与可疑交易监测义务；此外《电子商务法》第27、28条对平台设有商户身份核验登记及涉税信息报送义务。缺失该分析，“升级合规二审”的建议就缺乏法定义务锚点。</p>
+</li>
+</ol>
+<h2 id="是否发现足以推翻核心结论的问题">是否发现足以推翻核心结论的问题<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#是否发现足以推翻核心结论的问题" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>有。</strong> “初判与电商洗钱关联低”这一贯穿性运营结论应被推翻，改为”无法排除关联，须以 EDD 核实”。</p>
+<p>但需注意：<strong>初稿中”税务犯罪未被《刑法》第191条列为七类特定上游犯罪”这一纯法律命题经独立核验属实</strong>（虚开增值税专用发票罪、骗取出口退税罪、逃税罪均属《刑法》第三章第六节”危害税收征管罪”，不在191条列举范围内），可保留——但必须在保留的同时补充第312条兜底，否则构成误导性省略。</p>
+<h2 id="是否存在被其他研究人员忽略的风险">是否存在被其他研究人员忽略的风险<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#是否存在被其他研究人员忽略的风险" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>贸易型洗钱（TBML）与骗税的<strong>同构性</strong>：骗税的本质即虚构贸易背景与单证，与刷单、虚假交易洗钱的手段高度重叠；对有销量店铺（如 9528356725466 主体的 10w+ 单、10312610561076 的约 55k 单），订单/物流/资金流三方核对应是标准动作而非可选项。</li>
+<li>已决犯/在押人员的<strong>身份借用与代持经营风险</strong>：李娟娟案例中”服刑期间可排除命中”的逻辑依赖”入驻人=实际经营人”的未经证实假设。</li>
+<li>换壳再入驻风险：黑名单建议仅覆盖主体名称，未覆盖法定代表人、受益所有人、收款账户、设备等关联要素。</li>
+</ul>
+<h2 id="是否建议重新研究">是否建议重新研究<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#是否建议重新研究" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p><strong>建议对两部分重做研究</strong>：① 法律定性部分（补齐312条、两项司法解释、刑法修正案（十一）、平台义务主体地位）；② “洗钱关联性”的评级方法论（从断言式”初判关联低”改为可验证的风险评分）。案例处置框架（核身、文件复核、股权穿透、主体存续核查、EDD、黑名单）方向正确，可保留并强化。</p>
+<hr/>
+<h1 id="c-核心结论挑战清单">C. 核心结论挑战清单<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#c-核心结论挑战清单" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Issue ID</th><th>初稿结论</th><th>反向挑战</th><th>相反依据</th><th>是否足以推翻结论</th><th>风险等级</th></tr></thead><tbody><tr><td>RT-01</td><td>多个案例：“虚开发票以骗取出口退税，<strong>初判与电商洗钱关联低</strong>”</td><td>无任何方法论或事实依据；命中主体有伪造/欺诈前科，具备制造虚假交易与单证的能力；电商结算通道是处置犯罪所得的可用手段</td><td>《刑法》第312条覆盖一切犯罪所得；法释〔2025〕13号第1条：“其他方法”包括提供资金账户、转账或者其他支付结算；FATF将税务犯罪列为指定上游犯罪类别即否定”天然低关联”</td><td><strong>是</strong></td><td><strong>Critical</strong></td></tr><tr><td>RT-02</td><td>法律定性：税务犯罪”未被《刑法》第191条列为七类上游犯罪”（暗示洗钱规制相关性弱）</td><td>命题本身正确，但构成误导性省略：未提示第312条兜底——税务犯罪所得仍属”犯罪所得”，处置行为可构成掩隐罪；且骗税案件常与走私、虚开并案，若存在走私犯罪则191条直接适用</td><td>《刑法》第312条；法释〔2024〕10号第6条（洗钱罪与掩隐罪竞合按洗钱罪论处，反向印证双轨并行）；骗税案件多罪并处的司法实践</td><td>足以推翻其隐含推论（不推翻命题本身）</td><td>High</td></tr><tr><td>RT-03</td><td>”税务犯罪所得<strong>亦可</strong>纳入相关反洗钱风险识别和管理范围&quot;</td><td>&quot;亦可”表述过弱。2024《反洗钱法》第2条已将”其他犯罪所得及其收益”明确纳入；对义务机构而言这不是可选项而是法定职责</td><td>《反洗钱法》（2024修订）第2条原文列举”……金融诈骗犯罪<strong>以及其他犯罪所得及其收益</strong>”；义务机构客户尽调与可疑交易监测条款</td><td>足以修正表述（部分推翻）</td><td>High</td></tr><tr><td>RT-04</td><td>李娟娟案例：以”名单主体仍在服刑期间”排除命中</td><td>排除逻辑依赖”入驻人=实际经营人”假设；未考虑借用/冒用身份由同伙代持经营；该主体罪名系非法<strong>出售</strong>增值税专用发票，犯罪网络仍在场外</td><td>身份借用是电信网络诈骗及关联犯罪中的常见手法；2020-2024年全国检察机关起诉掩隐罪23.02万件，下游处置网络高度组织化</td><td>否（排除方向可接受），但须附加核验条件</td><td>Medium</td></tr><tr><td>RT-05</td><td>多个案例：“店铺正常经营无销量/无交易”→风险敞口表述偏弱或建议仅”调高等级观察”</td><td>休眠店铺仍可能是未来欺诈通道；骗税主体惯于”养店”后集中使用；零销量≠零风险</td><td>税务稽查实践中空壳企业长期存续待用的类型学</td><td>否，但处置建议需改为”持续监测+触发式复核”</td><td>Medium</td></tr><tr><td>RT-06</td><td>FATF部分：R.3解释性说明列举税务犯罪为指定犯罪类别</td><td>引用经核验<strong>属实</strong>，无需推翻；但初稿未指出其规范含义——FATF如此列举正是因为税务犯罪所得是公认的高洗钱关联上游犯罪，这与初稿”关联低”的运管结论内在矛盾</td><td>FATF 40项建议 Glossary / R.3 解释性说明；欧盟第4号反洗钱指令第3(4)(f）条同旨</td><td>否</td><td>Low</td></tr></tbody></table></div>
+<hr/>
+<h1 id="d-重大遗漏清单">D. 重大遗漏清单<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#d-重大遗漏清单" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>序号</th><th>遗漏问题</th><th>为什么重要</th><th>可能影响的法律结论</th><th>建议补充研究方向</th></tr></thead><tbody><tr><td>D-01</td><td>《刑法》第312条及法释〔2025〕13号（2025-08-26施行）</td><td>税务犯罪所得处置的刑事规制主通道；该解释第1条明确”其他方法”包括提供资金账户、转账等支付结算手段</td><td>直接推翻”与电商洗钱关联低”；平台结算通道本身可被评价为处置手段</td><td>司法解释第1-3条全文；平台结算账户控制关系的证据标准</td></tr><tr><td>D-02</td><td>法释〔2024〕10号（2024-08-20施行）</td><td>洗钱罪自洗钱/他洗钱认定标准、与掩隐罪竞合原则</td><td>完善法律定性框架；评估平台方”明知/应知”的刑事边界</td><td>解释第1、2、6条；单位犯罪条款</td></tr><tr><td>D-03</td><td>《刑法修正案（十一）》（2021-03-01施行）</td><td>自洗钱入刑、删除”明知&quot;&quot;协助”——商户本人通过自家店铺结算处置本人骗税所得的行为评价由此改变</td><td>”商户自己洗自己的钱”不再因缺乏第三方协助而出罪</td><td>修正后191条与312条的适用分工</td></tr><tr><td>D-04</td><td>平台自身义务主体地位分析</td><td>《反洗钱法》2024的义务机构（金融机构+特定非金融机构）若涵盖平台结算通道，则对”其他犯罪所得”负法定尽调/监测义务；义务的有无决定合规方案的强制力</td><td>决定”升级合规二审”是法定义务履行还是 discretionary 善举</td><td>平台结算通道主体及其牌照属性；《非银行支付机构监督管理条例》（2024-05-01施行）</td></tr><tr><td>D-05</td><td>《电子商务法》第27、28条</td><td>平台对商户身份、地址、联系方式、行政许可的核验登记义务及向市场监管/税务部门的报送义务；对失信税务主体，该义务加重</td><td>命中主体持续在营是否触发平台未履行核验/报送义务的质疑</td><td>平台商户准入规则与该条衔接；向税务报送的商户信息范围</td></tr><tr><td>D-06</td><td>贸易型洗钱（TBML）风险类型学</td><td>骗税与刷单洗钱的手段同构；有销量店铺的订单真实性核查缺失</td><td>10w+单店铺的风险评级可能显著偏低</td><td>订单-物流-资金流三方核对；退款率与纠纷指标</td></tr><tr><td>D-07</td><td>已决犯身份借用/代持经营风险</td><td>李娟娟案及其他无销量店铺的实际经营人未核实</td><td>”命中排除/降级”结论可能建立在虚假身份假设上</td><td>设备指纹、收款账户控制人、关联店铺网络分析</td></tr><tr><td>D-08</td><td>”已移送司法机关”案件的进展核查</td><td>除李娟娟案外，各案例后续判决结果未核查；刑罚执行状态直接影响处置力度（禁止入驻 vs 观察）</td><td>处置建议的强度缺乏案件状态支撑</td><td>中国裁判文书网、被执行人信息核查流程</td></tr><tr><td>D-09</td><td>黑名单要素覆盖范围</td><td>2791案例建议仅”商户主体及关联人员入黑名单库”，未明确覆盖法定代表人、受益所有人、收款账户、设备</td><td>换壳再入驻拦截可能失效</td><td>关联要素黑名单库设计</td></tr></tbody></table></div>
+<hr/>
+<h1 id="e-最不利监管视角分析">E. 最不利监管视角分析<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#e-最不利监管视角分析" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>以下模拟人民银行反洗钱部门、税务稽查、市场监管部门调查人员对初稿业务安排的<strong>可能质疑</strong>。注意：质疑不等于已成立违法。</p>
+<ol>
+<li><strong>方法论质疑</strong>：你们凭什么认定这些命中主体”与电商洗钱关联低”？请出示风险评估方法论、打分依据和历史验证数据。这是初稿最脆弱之处——监管必然追问。</li>
+<li><strong>单证真实性质疑</strong>：命中主体已被税务机关认定伪造发票（Forgery）。你们在入驻审核环节如何核验其提交的营业执照、收款账户的真实性？其再次使用伪造单证入驻，平台是否尽到了合理核验义务？</li>
+<li><strong>资金流质疑</strong>：若命中主体使用平台结算账户接收并转移资金，平台（及其结算通道提供方）是否履行了对”其他犯罪所得”的可疑交易监测义务？《反洗钱法》第2条已将其他犯罪所得明确纳入。</li>
+<li><strong>持续经营质疑</strong>：多个案例写明”已移送司法机关处理”，但店铺在案件办理期间持续正常经营、产生结算流水。你们是否持续跟踪案件进展？对判决前产生的资金流水作何解释？</li>
+<li><strong>订单真实性质疑</strong>：对有销量店铺（10w+单、55k单）且有骗税前科的主体，你们是否核查订单真实性、物流真实性、退款异常？是否排查以虚假交易清洗资金？</li>
+<li><strong>主体存续质疑</strong>：骗税被处罚的主体若已注销/吊销，其在平台店铺为何仍”正常经营”？平台商户状态与市场监管登记状态是否联动核验？</li>
+<li><strong>黑名单有效性质疑</strong>：对已退店主体（2791），黑名单是否覆盖法定代表人、受益所有人、收款账户与设备？如何防止换壳再次入驻？</li>
+<li><strong>身份冒用质疑</strong>：被判处10年有期徒刑的自然人名下店铺，以”服刑期间”排除命中是否核实了实际经营人？若店铺实际由同伙经营，平台是否构成放任？</li>
+</ol>
+<hr/>
+<h1 id="f-其他-agent-可能忽略的问题">F. 其他 Agent 可能忽略的问题<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#f-其他-agent-可能忽略的问题" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>第一轮审查按工作流约定<strong>未接收</strong> Gemini、DeepSeek、ChatGPT、Agent 6 的任何意见，本部分如实留空，不虚构他人观点。待第二轮补充审查时，将重点关注其他 Agent 是否同样接受了”税务犯罪=低洗钱关联”这一未经验证的共同假设。</p>
+<hr/>
+<h1 id="g-红队最终建议">G. 红队最终建议<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#g-红队最终建议" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<h2 id="必须推翻的结论">必须推翻的结论<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#必须推翻的结论" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li><strong>「虚开发票以骗取出口退税，初判与电商洗钱关联低」</strong>（RT-01，出现于至少4个案例的重复性结论）。理由：《刑法》第312条+法释〔2025〕13号已明确税务犯罪所得可经支付结算通道处置并构成掩隐罪；FATF将税务犯罪列为指定上游犯罪类别；命中主体的伪造前科与虚假交易能力使风险无法排除。应改为：“<strong>无法排除关联，应作为高风险事实触发EDD</strong>”。</li>
+</ol>
+<h2 id="必须补充的分析">必须补充的分析<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#必须补充的分析" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>法律定性部分补齐：《刑法》第312条、法释〔2025〕13号、法释〔2024〕10号、《刑法修正案（十一）》；</li>
+<li>平台自身及结算通道的义务主体地位分析（《反洗钱法》2024、《非银行支付机构监督管理条例》、《电子商务法》第27-28条）；</li>
+<li>TBML/刷单洗钱风险类型学写入商户评级标准；</li>
+<li>已决/在办案件进展的核查机制与处置联动。</li>
+</ol>
+<h2 id="待核实事项">待核实事项<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#待核实事项" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>各案例”已移送司法机关”后的判决与执行结果（初稿仅李娟娟案有判决信息）；</li>
+<li>平台结算通道的法律主体及其支付业务牌照状态；</li>
+<li>名单库（entityEnforcements）的数据来源、更新频率与字段完整性；</li>
+<li>对有销量店铺订单真实性的可核查数据范围（订单-物流-资金可核对性）；</li>
+<li>9个样本的时间跨度（2016-2024年命中记录）与当前状态的匹配性。</li>
+</ol>
+<h2 id="可以保留的原有结论">可以保留的原有结论<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#可以保留的原有结论" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li>“税务犯罪未被《刑法》第191条明确列为七类特定上游犯罪”——经独立核验<strong>属实</strong>，可保留，但必须同时补充第312条兜底，否则构成误导性省略；</li>
+<li>FATF R.3 将税务犯罪（直接税与间接税）列为指定犯罪类别的引用——经独立核验<strong>属实</strong>；</li>
+<li>2024《反洗钱法》第2条原文引用——经独立核验<strong>属实</strong>；</li>
+<li>案例层面处置建议框架（主体存续状态核查、文件真实性复核、股权穿透核验、经营实质复核、历史可疑交易核查、EDD触发、黑名单+再入驻拦截）——方向正确，可保留并按D项遗漏清单强化。</li>
+</ol>
+<hr/>
+<h2 id="严重程度统计">严重程度统计<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#严重程度统计" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>等级</th><th>数量</th><th>Issue ID</th></tr></thead><tbody><tr><td>Critical</td><td>1</td><td>RT-01</td></tr><tr><td>High</td><td>3</td><td>RT-02、RT-03、D-01（与RT-02重叠计算时以RT-02为准）</td></tr><tr><td>Medium</td><td>3</td><td>RT-04、RT-05、D-08</td></tr><tr><td>Low</td><td>1</td><td>RT-06</td></tr></tbody></table></div>
+<p><em>（D项遗漏中D-01至D-09整体按 High 处理，其中 D-01/D-02/D-04 与 C 表部分重叠。）</em></p>
+<hr/>
+<h2 id="附核验记录独立检索摘要">附：核验记录（独立检索摘要）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#附核验记录独立检索摘要" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>法释〔2024〕10号《关于办理洗钱刑事案件适用法律若干问题的解释》：最高人民法院、最高人民检察院2024年8月19日发布，自2024年8月20日施行，共13条；明确自洗钱/他洗钱认定、情节严重标准（500万元以上等）、洗钱与掩隐罪竞合按洗钱罪论处。</li>
+<li>法释〔2025〕13号《关于办理掩饰、隐瞒犯罪所得、犯罪所得收益刑事案件适用法律若干问题的解释》：2025年8月25日发布，自2025年8月26日施行，共12条；第1条明确第312条”其他方法”包括提供资金账户、转账或者其他支付结算等任何足以掩饰、隐瞒的行为手段；配套通报显示2020-2024年检察机关起诉掩隐罪23.02万件。</li>
+<li>《刑法修正案（十一）》：2021年3月1日施行，删除191条中”明知&quot;&quot;协助”表述，将自洗钱纳入打击范围。</li>
+<li>FATF《40项建议》R.3解释性说明及Glossary：税务犯罪（直接税与间接税）确属指定犯罪类别（Designated Categories of Offences）。</li>
+<li>《刑法》第191条七类上游犯罪列举（毒品、黑社会组织、恐怖活动、走私、贪污贿赂、破坏金融管理秩序、金融诈骗）——虚开增值税专用发票罪（第205条）、骗取出口退税罪（第204条）、逃税罪（第201条）均属第三章第六节”危害税收征管罪”，不在其列——核验属实。</li>
+</ul></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc"><button type="button" class="toc-header" aria-controls="toc-2" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-0" class="toc-content overflow"><li class="depth-0"><a href="#07_kimi_red_team_reviewmd" data-for="07_kimi_red_team_reviewmd">07_Kimi_Red_Team_Review.md</a></li><li class="depth-0"><a href="#a-审查基本信息" data-for="a-审查基本信息">A. 审查基本信息</a></li><li class="depth-0"><a href="#b-红队总体结论" data-for="b-红队总体结论">B. 红队总体结论</a></li><li class="depth-1"><a href="#最可能存在的三个重大问题" data-for="最可能存在的三个重大问题">最可能存在的三个重大问题</a></li><li class="depth-1"><a href="#是否发现足以推翻核心结论的问题" data-for="是否发现足以推翻核心结论的问题">是否发现足以推翻核心结论的问题</a></li><li class="depth-1"><a href="#是否存在被其他研究人员忽略的风险" data-for="是否存在被其他研究人员忽略的风险">是否存在被其他研究人员忽略的风险</a></li><li class="depth-1"><a href="#是否建议重新研究" data-for="是否建议重新研究">是否建议重新研究</a></li><li class="depth-0"><a href="#c-核心结论挑战清单" data-for="c-核心结论挑战清单">C. 核心结论挑战清单</a></li><li class="depth-0"><a href="#d-重大遗漏清单" data-for="d-重大遗漏清单">D. 重大遗漏清单</a></li><li class="depth-0"><a href="#e-最不利监管视角分析" data-for="e-最不利监管视角分析">E. 最不利监管视角分析</a></li><li class="depth-0"><a href="#f-其他-agent-可能忽略的问题" data-for="f-其他-agent-可能忽略的问题">F. 其他 Agent 可能忽略的问题</a></li><li class="depth-0"><a href="#g-红队最终建议" data-for="g-红队最终建议">G. 红队最终建议</a></li><li class="depth-1"><a href="#必须推翻的结论" data-for="必须推翻的结论">必须推翻的结论</a></li><li class="depth-1"><a href="#必须补充的分析" data-for="必须补充的分析">必须补充的分析</a></li><li class="depth-1"><a href="#待核实事项" data-for="待核实事项">待核实事项</a></li><li class="depth-1"><a href="#可以保留的原有结论" data-for="可以保留的原有结论">可以保留的原有结论</a></li><li class="depth-1"><a href="#严重程度统计" data-for="严重程度统计">严重程度统计</a></li><li class="depth-1"><a href="#附核验记录独立检索摘要" data-for="附核验记录独立检索摘要">附：核验记录（独立检索摘要）</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v5.0.0</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script src="../../../static/resource-after-e13fffa1.js" type="application/javascript" data-persist="true"></script><script src="../../../static/resource-after-8b336f9a.js" type="application/javascript" data-persist="true"></script><script src="../../../static/resource-after-baba652b.js" type="application/javascript" data-persist="true"></script><script src="../../../static/resource-after-5eb75950.js" type="module" data-persist="true"></script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../../postscript-3426b91c.js" type="module" data-persist="true"></script></html>
